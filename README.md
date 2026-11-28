@@ -162,6 +162,7 @@ Not affiliated with Google, RobTop Games, or the Geode team.
 Geometry Dash is a trademark of RobTop Games. Google Meet is a trademark of Google LLC.
 
 Probably wont work with a call with 4+ members haven't tested because i have no friends...
+
 some of this is ai dont worry about it...
 
 ## License

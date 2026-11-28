@@ -8,10 +8,10 @@ Made for the classic problem: a friend is spamming soundboards on their screensh
 
 ## What's in here
 
-|Part|What it does|Folder|
+|Part|What it does|Filetype|
 |-|-|-|
-|**Chrome extension**|Adds a panel to Google Meet with a mute switch and live level bar for every audio source going to your speakers. Includes the Geometry Dash trigger.|`extension/`|
-|**Geode mod (Stream Muter Bridge)**|Reports your Geometry Dash level progress on `http://127.0.0.1:8765` so the extension can react to it. Only needed for the Geometry Dash trigger.|`mod/`|
+|**Chrome extension**|Adds a panel to Google Meet with a mute switch and live level bar for every audio source going to your speakers. Includes the Geometry Dash trigger.|`.zip`|
+|**Geode mod (Stream Muter Bridge)**|Reports your Geometry Dash level progress on `http://127.0.0.1:8765` so the extension can react to it. Only needed for the Geometry Dash trigger.|`.geode`|
 
 The extension works fine on its own. The mod is optional.
 
